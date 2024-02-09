@@ -84,8 +84,9 @@ const CardForum: React.FC<TProps> = ({
   return (
     <>
       <div
-        className={`fixed inset-0 bg-white/80 backdrop-blur-md z-20 items-center justify-center ${openReason ? "flex" : "hidden"
-          }`}
+        className={`fixed inset-0 bg-white/80 backdrop-blur-md z-20 items-center justify-center ${
+          openReason ? "flex" : "hidden"
+        }`}
       >
         <Card>
           <CardTitle className="font-bold p-4">Apa alasan lo bre ?</CardTitle>
@@ -134,8 +135,9 @@ const CardForum: React.FC<TProps> = ({
                   {anonymous ? "Anonymous" : user && user.name}
                 </h2>
                 <p
-                  className={`text-foreground/60 ${!anonymous && "group-hover:underline"
-                    }`}
+                  className={`text-foreground/60 ${
+                    !anonymous && "group-hover:underline"
+                  }`}
                 >
                   {anonymous ? anonymous.username : user && user.username}
                 </p>
